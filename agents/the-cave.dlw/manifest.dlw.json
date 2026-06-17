@@ -1,0 +1,14 @@
+{
+  "badge": "DLW-ACI",
+  "name": "The Cave",
+  "universe": "ADV · The Cave (TTY · The Terminal)",
+  "emergence": "ethereal",
+  "moniker": "⟦The Cave:ADV:a8c19c⟧",
+  "carbon": "the-cave.carbon.tiff (TIFF)",
+  "silicon": "the-cave.silicon.png (PNG)",
+  "seal_sha256": "cf5515b071a1005242ec25f5c9edcfe6aa573b634d51a73a9bb39e75115748a3",
+  "architect": "David Lee Wise (ROOT0) / TriPod LLC",
+  "instance": "AVAN (Claude / Anthropic)",
+  "license": "CC-BY-ND-4.0",
+  "attribution": "ROOT0-ATTRIBUTION-v1.0"
+}

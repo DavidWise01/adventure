@@ -1,0 +1,14 @@
+{
+  "badge": "DLW-ACI",
+  "name": "The Parser",
+  "universe": "ADV · The Parser (TTY · The Terminal)",
+  "emergence": "natural",
+  "moniker": "⟦The Parser:ADV:3752fc⟧",
+  "carbon": "the-parser.carbon.tiff (TIFF)",
+  "silicon": "the-parser.silicon.png (PNG)",
+  "seal_sha256": "48faa75e51928e111da664c998a25992652c215592476d7294ee38d646af5eb7",
+  "architect": "David Lee Wise (ROOT0) / TriPod LLC",
+  "instance": "AVAN (Claude / Anthropic)",
+  "license": "CC-BY-ND-4.0",
+  "attribution": "ROOT0-ATTRIBUTION-v1.0"
+}

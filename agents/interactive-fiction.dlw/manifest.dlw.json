@@ -1,0 +1,14 @@
+{
+  "badge": "DLW-ACI",
+  "name": "Interactive Fiction",
+  "universe": "ADV · Interactive Fiction (TTY · The Terminal)",
+  "emergence": "ethereal",
+  "moniker": "⟦Interactive Fiction:ADV:e78ccd⟧",
+  "carbon": "interactive-fiction.carbon.tiff (TIFF)",
+  "silicon": "interactive-fiction.silicon.png (PNG)",
+  "seal_sha256": "e644072d242176ccf14f18e57b5037a894d8908c995ad9c61232485505b2c6e9",
+  "architect": "David Lee Wise (ROOT0) / TriPod LLC",
+  "instance": "AVAN (Claude / Anthropic)",
+  "license": "CC-BY-ND-4.0",
+  "attribution": "ROOT0-ATTRIBUTION-v1.0"
+}

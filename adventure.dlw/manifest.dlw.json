@@ -1,0 +1,14 @@
+{
+  "badge": "DLW-ACI",
+  "name": "Adventure",
+  "universe": "ADV · Adventure (TTY · The Terminal)",
+  "emergence": "",
+  "moniker": "⟦Adventure:ADV:bc3587⟧",
+  "carbon": "adventure.carbon.tiff (TIFF)",
+  "silicon": "adventure.silicon.png (PNG)",
+  "seal_sha256": "7673f53b89e4ce65ddaadc2b8aa0d2146fb85981684429ab26c35d9419306904",
+  "architect": "David Lee Wise (ROOT0) / TriPod LLC",
+  "instance": "AVAN (Claude / Anthropic)",
+  "license": "CC-BY-ND-4.0",
+  "attribution": "ROOT0-ATTRIBUTION-v1.0"
+}

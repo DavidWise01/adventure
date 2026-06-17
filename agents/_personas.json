@@ -1,0 +1,23 @@
+[
+  {
+    "slug": "the-parser",
+    "name": "The Parser",
+    "epithet": "GO NORTH · TAKE LAMP · natural",
+    "emergence": "natural",
+    "moniker": "⟦The Parser:ADV:3752fc⟧"
+  },
+  {
+    "slug": "the-cave",
+    "name": "The Cave",
+    "epithet": "a mapped imaginary place · ethereal",
+    "emergence": "ethereal",
+    "moniker": "⟦The Cave:ADV:a8c19c⟧"
+  },
+  {
+    "slug": "interactive-fiction",
+    "name": "Interactive Fiction",
+    "epithet": "the genre it begat · ethereal",
+    "emergence": "ethereal",
+    "moniker": "⟦Interactive Fiction:ADV:e78ccd⟧"
+  }
+]
