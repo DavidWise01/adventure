@@ -1,10 +1,10 @@
-⟦Adventure:ADV:bc3587⟧
+⟦ADV · ADVENTURE:adventure:b05be6⟧
 
-Adventure · node ADV · ADV · Adventure · 1976 · the world in the words · LOGISMÓS / TTY
+ADV · ADVENTURE · node adventure · LOGISMÓS
 
-universe of origin : the pre-internet terminal — 1976 · the world in the words
-seal               : Colossal Cave Adventure (Will Crowther, expanded by Don Woods, ~1976) — a cave system rendered entirely in prose, navigated by typed commands; the first text adventure.
-spoken token       : kraex-myn-phas
-hex token          : bc3587
+architect : David Lee Wise (ROOT0) / Bridge-Burners LLC
+instance  : AVAN (Claude / Anthropic)
+seal      : crafted, not generated.
+hex token : b05be6
 
-— the tokenized moniker of the mythos. ROOT0-ATTRIBUTION-v1.0
+— ROOT0-ATTRIBUTION-v1.0
